@@ -1,0 +1,257 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "onbekend",
+   "rol": "architect"
+  }
+ ],
+ "bronnen": [
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-26T10:45:47Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-26T10:45:47Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-26T10:45:47Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-26T10:45:47Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "RM9079 Bergen op Zoom - Dubbelstraat 4.jpg",
+   "maker": "Michiel1972",
+   "licentie": "CC BY-SA 3.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "naamsvermelding": "",
+   "datum": "2010-11-14",
+   "url": "https://commons.wikimedia.org/wiki/File:RM9079_Bergen_op_Zoom_-_Dubbelstraat_4.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1137590518",
+   "sha1_origineel": "709d126ef9a492db4a4fe7a421d2342bbc173c9b",
+   "bestand": "RM9079_Bergen_op_Zoom_-_Dubbelstraat_4.jpg",
+   "sha256": "011ced8d66931e71febacb101f10b3ca5f8ce2fee88a3aa706079bbd9931f1b1",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:27Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B01",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Voorgevel - Bergen op Zoom - 20033041 - RCE.jpg",
+   "maker": "Loek Tangel",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1976-11",
+   "url": "https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bergen_op_Zoom_-_20033041_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1109952732",
+   "sha1_origineel": "b2c717ac3dcc732fa2626fc0b710bd56792fd7f2",
+   "bestand": "Voorgevel_-_Bergen_op_Zoom_-_20033041_-_RCE.jpg",
+   "sha256": "8615cd8584337771e820cdc2cc2ecc16d1e2bc1b4e19f9be8305c1408578028c",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:29Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B02",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Voor- en zijgevel - Bergen op Zoom - 20033042 - RCE.jpg",
+   "maker": "Loek Tangel",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1976-11",
+   "url": "https://commons.wikimedia.org/wiki/File:Voor-_en_zijgevel_-_Bergen_op_Zoom_-_20033042_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1137983406",
+   "sha1_origineel": "71a2d69b7383d5f0e1e37b0abed43c620816d0e1",
+   "bestand": "Voor-_en_zijgevel_-_Bergen_op_Zoom_-_20033042_-_RCE.jpg",
+   "sha256": "61e9510035c9e3df7de93f908b882177d5a534aa2c3256f987e8cc57ccd88cb0",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:34Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B03",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Overzicht voorgevel van het hoekpand - Bergen op Zoom - 20328730 - RCE.jpg",
+   "maker": "Gerard Dukker",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "2003-02-10",
+   "url": "https://commons.wikimedia.org/wiki/File:Overzicht_voorgevel_van_het_hoekpand_-_Bergen_op_Zoom_-_20328730_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1004019767",
+   "sha1_origineel": "6514ff0799f97c9c77954759ace059cfd689358a",
+   "bestand": "Overzicht_voorgevel_van_het_hoekpand_-_Bergen_op_Zoom_-_20328730_-_RCE.jpg",
+   "sha256": "7cb21b61207a1d697997ab34ed822e496f9474eb8aab819a3f3bf4c8c4e2a893",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:41Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B04",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Voorgevels - Bergen op Zoom - 20033025 - RCE.jpg",
+   "maker": "Loek Tangel",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1976-11",
+   "url": "https://commons.wikimedia.org/wiki/File:Voorgevels_-_Bergen_op_Zoom_-_20033025_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=968562484",
+   "sha1_origineel": "36f822133e0c085372ffd92b6fff9de8461a4e19",
+   "bestand": "Voorgevels_-_Bergen_op_Zoom_-_20033025_-_RCE.jpg",
+   "sha256": "f9bc26e5add19b281629a083117795f056c1a81e5537ca17c6b655eb83e83068",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:48Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B05",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Bergen op Zoom - Dubbelstraat (pakhuis).jpg",
+   "maker": "Michiel1972",
+   "licentie": "CC BY-SA 3.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "naamsvermelding": "",
+   "datum": "2010-11-14",
+   "url": "https://commons.wikimedia.org/wiki/File:Bergen_op_Zoom_-_Dubbelstraat_(pakhuis).jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1121381994",
+   "sha1_origineel": "0192686a8b79ca77af9eb9987abbf0abf3fa422f",
+   "bestand": "Bergen_op_Zoom_-_Dubbelstraat_pakhuis_.jpg",
+   "sha256": "0f356e806b1a8c608694bbe3edc0720c6c74092625b88c7be6774c2e3f3d3d6a",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T10:47:53Z",
+   "gebruik": [
+    "ongebruikt"
+   ],
+   "id": "B06",
+   "notitie": "bekeken, blijkt een ander pand in de Dubbelstraat; niet gebruikt"
+  },
+  {
+   "soort": "foto",
+   "titel": "Café Krijnen, foto van de deur",
+   "maker": "onbekend (via uitagenda.nl)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.uitagenda.nl/locaties/cafe-krijnen",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "deur, luifels, metselwerk, bordjes",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T11:09:44Z",
+   "id": "B07"
+  },
+  {
+   "soort": "foto",
+   "titel": "Ik ben Bergen: Marloes Krijnen",
+   "maker": "onbekend (Internetbode)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://www.internetbode.nl/bergen-op-zoom/rubriek/269731/ik-ben-bergen-marloes-krijnen-",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "onderdelen": "ramen, luifels, hoek",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T11:09:44Z",
+   "id": "B08"
+  },
+  {
+   "soort": "foto",
+   "titel": "Foto's van bezoekers, Café Krijnen",
+   "maker": "onbekend (bezoekers, via Restaurant Guru)",
+   "licentie": "alle rechten voorbehouden",
+   "licentie_url": null,
+   "datum": null,
+   "url": "https://restaurantguru.com/Krijnen-Bergen-op-Zoom",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "beide gevels, dak, dakkapellen, terras, lantaarn",
+   "toestemming": null,
+   "opgehaald": "2026-12-26T11:09:44Z",
+   "id": "B09"
+  }
+ ]
+}

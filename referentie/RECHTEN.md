@@ -1,0 +1,23 @@
+# Bronnen en rechten
+
+Gemaakt met `bronnen.py lijst` uit `bronnen.json`. Per bron staat er wie de maker is, onder welke licentie hij is gebruikt en waarvoor. Geen juridisch advies.
+
+- Ontwerp (architect): onbekend
+
+| | Bron | Maker | Licentie | Gebruikt voor | Opgehaald |
+|---|---|---|---|---|---|
+| AHN | [Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)](https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities) | Het Waterschapshuis / Rijkswaterstaat | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.nl) | maten afgelezen, meetgegevens in het model: hoogtes, erf en begroeiing | 2026-12-26 |
+| LUCHT | [Luchtfoto's 2026, 2025, 2024](https://www.beeldmateriaal.nl/) | Beeldmateriaal.nl, via PDOK (uitsnede) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.nl) | maten afgelezen, meetgegevens in het model: plattegrond en daken | 2026-12-26 |
+| 3DBAG | [3DBAG, gebouwen lod 2.2](https://docs.3dbag.nl/en/copyright/) | © 3DBAG by 3D geoinformation research group and 3DGI | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | maten afgelezen, meetgegevens in het model: buurpanden in de renders en het eerste blokmodel | 2026-12-26 |
+| BAG | [Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)](https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities) | Kadaster | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.nl) | maten afgelezen, meetgegevens in het model: omtrek | 2026-12-26 |
+| B01 | [RM9079 Bergen op Zoom - Dubbelstraat 4.jpg](https://commons.wikimedia.org/wiki/File:RM9079_Bergen_op_Zoom_-_Dubbelstraat_4.jpg) | Michiel1972 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=1137590518)) | niet gebruikt | 2026-12-26 |
+| B02 | [Voorgevel - Bergen op Zoom - 20033041 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Voorgevel_-_Bergen_op_Zoom_-_20033041_-_RCE.jpg) | Rijksdienst voor het Cultureel Erfgoed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=1109952732)) | niet gebruikt | 2026-12-26 |
+| B03 | [Voor- en zijgevel - Bergen op Zoom - 20033042 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Voor-_en_zijgevel_-_Bergen_op_Zoom_-_20033042_-_RCE.jpg) | Rijksdienst voor het Cultureel Erfgoed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=1137983406)) | niet gebruikt | 2026-12-26 |
+| B04 | [Overzicht voorgevel van het hoekpand - Bergen op Zoom - 20328730 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Overzicht_voorgevel_van_het_hoekpand_-_Bergen_op_Zoom_-_20328730_-_RCE.jpg) | Rijksdienst voor het Cultureel Erfgoed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=1004019767)) | niet gebruikt | 2026-12-26 |
+| B05 | [Voorgevels - Bergen op Zoom - 20033025 - RCE.jpg](https://commons.wikimedia.org/wiki/File:Voorgevels_-_Bergen_op_Zoom_-_20033025_-_RCE.jpg) | Rijksdienst voor het Cultureel Erfgoed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=968562484)) | niet gebruikt | 2026-12-26 |
+| B06 | [Bergen op Zoom - Dubbelstraat (pakhuis).jpg](https://commons.wikimedia.org/wiki/File:Bergen_op_Zoom_-_Dubbelstraat_(pakhuis%29.jpg) | Michiel1972 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) ([stand bij ophalen](https://commons.wikimedia.org/w/index.php?oldid=1121381994)) | niet gebruikt | 2026-12-26 |
+| B07 | [Café Krijnen, foto van de deur](https://www.uitagenda.nl/locaties/cafe-krijnen) | onbekend (via uitagenda.nl) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: deur, luifels, metselwerk, bordjes | 2026-12-26 |
+| B08 | [Ik ben Bergen: Marloes Krijnen](https://www.internetbode.nl/bergen-op-zoom/rubriek/269731/ik-ben-bergen-marloes-krijnen-) | onbekend (Internetbode) | alle rechten voorbehouden | als voorbeeld bij het tekenen: ramen, luifels, hoek | 2026-12-26 |
+| B09 | [Foto's van bezoekers, Café Krijnen](https://restaurantguru.com/Krijnen-Bergen-op-Zoom) | onbekend (bezoekers, via Restaurant Guru) | alle rechten voorbehouden | maten afgelezen, als voorbeeld bij het tekenen: beide gevels, dak, dakkapellen, terras, lantaarn | 2026-12-26 |
+
+Foto's staan niet in deze repo, tenzij erbij staat dat ze getoond worden. Klopt er iets niet, of wil je dat een bron wordt verwijderd? Open een issue in deze repo.
